@@ -31,3 +31,20 @@ class PageContentItem(scrapy.Item):
     depth = scrapy.Field()
     html = scrapy.Field()
     saved_at = scrapy.Field()
+
+class DepthOneSummaryItem(scrapy.Item):
+    """Aggregated links extracted from all depth-1 parent pages."""
+
+    source_url = scrapy.Field()
+    source_title = scrapy.Field()
+
+    depth = scrapy.Field()
+
+    total_parent_pages = scrapy.Field()
+    successful_parent_pages = scrapy.Field()
+    failed_parent_pages = scrapy.Field()
+
+    total_links = scrapy.Field()
+    extracted_at = scrapy.Field()
+
+    links = scrapy.Field()
