@@ -48,3 +48,10 @@ class DepthOneSummaryItem(scrapy.Item):
     extracted_at = scrapy.Field()
 
     links = scrapy.Field()
+
+class DepthTwoSummaryItem(scrapy.Item):
+    """One final JSON object containing run metadata and formulations."""
+
+    metadata = scrapy.Field()
+    formulations = scrapy.Field()
+    input_issues = scrapy.Field()

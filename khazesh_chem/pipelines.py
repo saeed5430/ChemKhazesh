@@ -8,6 +8,7 @@ from scrapy.exceptions import DropItem
 from khazesh_chem.items import (
     CategorySummaryItem,
     DepthOneSummaryItem,
+    DepthTwoSummaryItem,
     PageContentItem,
 )
 
@@ -49,6 +50,10 @@ class ItemValidationPipeline:
         elif isinstance(item, DepthOneSummaryItem):
 
             self._validate_depth_one_summary(adapter)
+
+        elif isinstance(item, DepthTwoSummaryItem):
+
+            self._validate_depth_two_summary(adapter)
 
         elif isinstance(item, PageContentItem):
 
@@ -223,6 +228,95 @@ class ItemValidationPipeline:
                 "Parent-page counters do not match "
                 "total_parent_pages"
             )
+
+    def _validate_depth_two_summary(self, adapter):
+        """Validate the final depth-two formulation document.
+
+        Incomplete formulation records are intentionally retained. This
+        method validates the envelope and essential identifiers; detailed
+        field validation is performed by the Pydantic models in the parser.
+        """
+
+        metadata = adapter.get("metadata")
+        formulations = adapter.get("formulations")
+        input_issues = adapter.get("input_issues", [])
+
+        if not isinstance(metadata, dict):
+            raise DropItem(
+                "Depth-two summary metadata must be a dictionary"
+            )
+
+        if metadata.get("depth") != 2:
+            raise DropItem(
+                "Depth-two summary must have depth=2"
+            )
+
+        if not isinstance(formulations, list):
+            raise DropItem(
+                "Depth-two formulations must be a list"
+            )
+
+        if not isinstance(input_issues, list):
+            raise DropItem(
+                "Depth-two input_issues must be a list"
+            )
+
+        total_pages = metadata.get("total_pages")
+
+        if type(total_pages) is not int or total_pages < 0:
+            raise DropItem(
+                "metadata.total_pages must be a non-negative integer"
+            )
+
+        if total_pages != len(formulations):
+            raise DropItem(
+                "metadata.total_pages must match formulations length"
+            )
+
+        allowed_statuses = {
+            "success",
+            "partial",
+            "failed",
+        }
+
+        for index, record in enumerate(formulations):
+
+            if not isinstance(record, dict):
+                raise DropItem(
+                    f"Formulation at index {index} must be a dictionary"
+                )
+
+            extraction_status = record.get("extraction_status")
+
+            if extraction_status not in allowed_statuses:
+                raise DropItem(
+                    f"Formulation at index {index} has an invalid "
+                    f"extraction_status: {extraction_status!r}"
+                )
+
+            source = record.get("source")
+
+            if not isinstance(source, dict):
+                raise DropItem(
+                    f"Formulation at index {index} is missing source metadata"
+                )
+
+            if not is_valid_http_url(source.get("url")):
+                raise DropItem(
+                    f"Formulation at index {index} has an invalid source URL"
+                )
+
+            if source.get("depth", 2) != 2:
+                raise DropItem(
+                    f"Formulation at index {index} must have source.depth=2"
+                )
+
+        for index, issue in enumerate(input_issues):
+
+            if not isinstance(issue, dict):
+                raise DropItem(
+                    f"Input issue at index {index} must be a dictionary"
+                )
 
     def _validate_page_content(self, adapter):
         """Validate cleaned HTML snapshots."""

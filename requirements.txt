@@ -1,3 +1,4 @@
 # Compatible with the user's existing Python 3.10 / Scrapy 2.19 environment.
 Scrapy==2.19.0
 scrapy-playwright==0.0.48
+pydantic>=2.7,<3

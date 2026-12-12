@@ -8,6 +8,7 @@ from pathlib import Path
 from khazesh_chem.items import (
     CategorySummaryItem,
     DepthOneSummaryItem,
+    DepthTwoSummaryItem,
     PageContentItem,
 )
 
@@ -178,6 +179,7 @@ PLAYWRIGHT_DEFAULT_NAVIGATION_TIMEOUT = 30_000
 PLAYWRIGHT_MAX_CONTEXTS = 1
 PLAYWRIGHT_MAX_PAGES_PER_CONTEXT = 1
 
+
 # ============================================================
 # Item pipelines
 # ============================================================
@@ -252,6 +254,23 @@ FEEDS = {
         "overwrite": True,
         "item_classes": [
             DepthOneSummaryItem
+        ],
+    },
+
+    # --------------------------------------------------------
+    # Depth two: Extracted formulation details
+    # --------------------------------------------------------
+
+    str(
+        OUTPUT_DIR / "%(name)s_depth_2_%(time)s.json"
+    ): {
+        "format": "json_object",
+        "encoding": "utf-8",
+        "indent": 2,
+        "store_empty": False,
+        "overwrite": True,
+        "item_classes": [
+            DepthTwoSummaryItem
         ],
     },
 
