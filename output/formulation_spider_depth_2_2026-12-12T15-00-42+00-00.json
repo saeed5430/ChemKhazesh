@@ -1,0 +1,494 @@
+{
+  "metadata": {
+    "run_id": "2026-12-12T15-00-44+00-00",
+    "depth": 2,
+    "input_depth": 1,
+    "input_file": "category_spider_depth_1_2026-12-12T11-04-11+00-00.json",
+    "source_url": "https://www.personalcaremagazine.com/formulations",
+    "source_title": "Formulations Search",
+    "input_extracted_at": "2026-12-12T11:20:18+00:00",
+    "started_at": "2026-12-12T15:00:44+00:00",
+    "completed_at": "2026-12-12T15:01:07+00:00",
+    "duration_seconds": 22.619,
+    "input_relationship_count": 3955,
+    "input_reported_total_links": 2110,
+    "unique_urls_in_input": 2110,
+    "duplicate_urls_collapsed": 1845,
+    "scheduled_pages": 1,
+    "total_pages": 1,
+    "completed_pages": 1,
+    "successful_pages": 1,
+    "partial_pages": 0,
+    "failed_pages": 0,
+    "http_success_pages": 1,
+    "http_error_pages": 0,
+    "request_failed_pages": 0,
+    "parser_failed_pages": 0,
+    "pages_with_warnings": 0,
+    "pages_with_errors": 0,
+    "total_phases": 3,
+    "total_ingredients": 11,
+    "pages_without_phases": 0,
+    "partial_ingredient_rows": 11,
+    "empty_ingredient_placeholders": 0,
+    "structurally_incomplete_phases": 0,
+    "complete_extraction_rate_percent": 100.0,
+    "http_success_rate_percent": 100.0,
+    "test_limit_applied": true,
+    "parser_version": "1.0.0"
+  },
+  "formulations": [
+    {
+      "source": {
+        "url": "https://www.personalcaremagazine.com/formulation-details/957/under-shower-lotion",
+        "final_url": "https://www.personalcaremagazine.com/formulation-details/957/under-shower-lotion",
+        "depth": 2,
+        "http_status": 200,
+        "scraped_at": "2026-12-12T15:01:07+00:00",
+        "parser_version": "1.0.0",
+        "raw_html_path": "raw_html/2026-12-12T15-00-44+00-00/22394cc3f2beff17b776.html",
+        "html_sha256": "8e73ebca56ddb51a51b7a0165833337cc3c5134c2a0eec3d68e3c00c2b5bb23e",
+        "formulation_link_text": "UNDER SHOWER LOTION",
+        "formulation_link_texts": [
+          "UNDER SHOWER LOTION"
+        ],
+        "parent_url": "https://www.personalcaremagazine.com/formulations-by-company/1346/zschimmer-schwarz-gmbh-co-kg",
+        "parent_category": null,
+        "parent_group": "Formulations By Supplier",
+        "parent_urls": [
+          "https://www.personalcaremagazine.com/formulations-by-company/1346/zschimmer-schwarz-gmbh-co-kg"
+        ],
+        "categories": [],
+        "parent_contexts": [
+          {
+            "parent_url": "https://www.personalcaremagazine.com/formulations-by-company/1346/zschimmer-schwarz-gmbh-co-kg",
+            "parent_link_text": "Zschimmer & Schwarz GmbH & Co. KG (29)",
+            "parent_group": "Formulations By Supplier",
+            "category_name": null
+          }
+        ]
+      },
+      "title": {
+        "raw": "UNDER SHOWER LOTION",
+        "normalized": "UNDER SHOWER LOTION",
+        "present": true
+      },
+      "supplier": {
+        "name": {
+          "raw": "\n            Zschimmer & Schwarz GmbH & Co. KG\n        ",
+          "normalized": "Zschimmer & Schwarz GmbH & Co. KG",
+          "present": true
+        },
+        "source_href": "/supplier-details/1346/zschimmer-schwarz-gmbh-co-kg",
+        "absolute_url": "https://www.personalcaremagazine.com/supplier-details/1346/zschimmer-schwarz-gmbh-co-kg"
+      },
+      "introduction": {
+        "raw": null,
+        "normalized": null,
+        "present": false
+      },
+      "phases": [
+        {
+          "phase_order": 1,
+          "phase_code": "A",
+          "column_headers": [
+            "Product",
+            "INCI Name",
+            "Supplier",
+            "Volume"
+          ],
+          "ingredients": [
+            {
+              "ingredient_order": 1,
+              "product": {
+                "raw": "Jojoba oil",
+                "normalized": "Jojoba oil",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Simmondsia Chinensis (Jojoba) Seed Oil)",
+                "normalized": "(Simmondsia Chinensis (Jojoba) Seed Oil)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "6.5",
+                "normalized": "6.5",
+                "decimal_value": "6.5",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 2,
+              "product": {
+                "raw": "Petrolatum white",
+                "normalized": "Petrolatum white",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Petrolatum)",
+                "normalized": "(Petrolatum)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "6.0",
+                "normalized": "6.0",
+                "decimal_value": "6.0",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 3,
+              "product": {
+                "raw": "Lanolin Blend 1",
+                "normalized": "Lanolin Blend 1",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Lanolin (and) Caprylic/Capric Triglyceride)",
+                "normalized": "(Lanolin (and) Caprylic/Capric Triglyceride)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "4.5",
+                "normalized": "4.5",
+                "decimal_value": "4.5",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 4,
+              "product": {
+                "raw": "Berry Wax 6290 2",
+                "normalized": "Berry Wax 6290 2",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Rhus Verniciflua Peel Wax)",
+                "normalized": "(Rhus Verniciflua Peel Wax)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "1.0",
+                "normalized": "1.0",
+                "decimal_value": "1.0",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 5,
+              "product": {
+                "raw": "Carbopol ETD 2020 3",
+                "normalized": "Carbopol ETD 2020 3",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Acrylates/C10-30 Alkyl Acrylate",
+                "normalized": "(Acrylates/C10-30 Alkyl Acrylate",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "0.8",
+                "normalized": "0.8",
+                "decimal_value": "0.8",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            }
+          ],
+          "unmapped_cells": [],
+          "phase_status": "complete"
+        },
+        {
+          "phase_order": 2,
+          "phase_code": "B",
+          "column_headers": [
+            "Product",
+            "INCI Name",
+            "Supplier",
+            "Volume"
+          ],
+          "ingredients": [
+            {
+              "ingredient_order": 1,
+              "product": {
+                "raw": "Water",
+                "normalized": "Water",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Aqua (Water))",
+                "normalized": "(Aqua (Water))",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "approx 62.7",
+                "normalized": "approx 62.7",
+                "decimal_value": null,
+                "kind": "unparsed",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 2,
+              "product": {
+                "raw": "Protelan LS 9011",
+                "normalized": "Protelan LS 9011",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Sodium Lauroyl Sarcosinate)",
+                "normalized": "(Sodium Lauroyl Sarcosinate)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "10.0",
+                "normalized": "10.0",
+                "decimal_value": "10.0",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 3,
+              "product": {
+                "raw": "Amphotensid B 5",
+                "normalized": "Amphotensid B 5",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Cocamidopropyl Betaine)",
+                "normalized": "(Cocamidopropyl Betaine)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "4.0",
+                "normalized": "4.0",
+                "decimal_value": "4.0",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 4,
+              "product": {
+                "raw": "Protelan AGL 95",
+                "normalized": "Protelan AGL 95",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Sodium Lauroyl Glutamate)",
+                "normalized": "(Sodium Lauroyl Glutamate)",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "4.0",
+                "normalized": "4.0",
+                "decimal_value": "4.0",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            }
+          ],
+          "unmapped_cells": [],
+          "phase_status": "complete"
+        },
+        {
+          "phase_order": 3,
+          "phase_code": "C",
+          "column_headers": [
+            "Product",
+            "INCI Name",
+            "Supplier",
+            "Volume"
+          ],
+          "ingredients": [
+            {
+              "ingredient_order": 1,
+              "product": {
+                "raw": "Perfume",
+                "normalized": "Perfume",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "(Parfum (Fragrance))",
+                "normalized": "(Parfum (Fragrance))",
+                "present": true,
+                "state": "present"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "0.5",
+                "normalized": "0.5",
+                "decimal_value": "0.5",
+                "kind": "numeric",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            },
+            {
+              "ingredient_order": 2,
+              "product": {
+                "raw": "Preservative",
+                "normalized": "Preservative",
+                "present": true,
+                "state": "present"
+              },
+              "inci_name": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "supplier": {
+                "raw": "",
+                "normalized": null,
+                "present": true,
+                "state": "empty"
+              },
+              "volume": {
+                "raw": "q.s",
+                "normalized": "q.s",
+                "decimal_value": null,
+                "kind": "symbolic",
+                "state": "present"
+              },
+              "extra_cells": [],
+              "row_status": "partial"
+            }
+          ],
+          "unmapped_cells": [],
+          "phase_status": "complete"
+        }
+      ],
+      "preparation": {
+        "raw": "Heat phase A up to approx. 70°C and stir some time.\nPhase B: Heat up to approx. 70°C while stirring.\nAdd phase B to phase A and homogenise directly. Cool down to approx.\n30°C, add phase C and stir to homogeneity. Adjust pH if necessary.",
+        "normalized": "Heat phase A up to approx. 70°C and stir some time.\nPhase B: Heat up to approx. 70°C while stirring.\nAdd phase B to phase A and homogenise directly. Cool down to approx.\n30°C, add phase C and stir to homogeneity. Adjust pH if necessary.",
+        "present": true
+      },
+      "notes": {
+        "raw": "Properties\nAppearance: White emulsion\npH value: Approx. 5.5 (original)\nSuppliers\n1 Deutsche Lanolin 2 Kahl Wax 3 Carbopol",
+        "normalized": "Properties\nAppearance: White emulsion\npH value: Approx. 5.5 (original)\nSuppliers\n1 Deutsche Lanolin 2 Kahl Wax 3 Carbopol",
+        "present": true
+      },
+      "disclaimer": {
+        "raw": "\n            While every effort has been made to reproduce these formulations correctly, the\n            Publisher of this website cannot accept any liability for the information presented.\n            All formulations are provided in good faith, but no warranty is given as to accuracy\n            of information or results, or suitability for a particular use, nor is freedom from\n            patent infringement to be inferred. Formulations are offered solely for consideration\n            by the participating manufacturers. Continued use of this web site infers acceptance\n            of this disclaimer.\n        ",
+        "normalized": "While every effort has been made to reproduce these formulations correctly, the\nPublisher of this website cannot accept any liability for the information presented.\nAll formulations are provided in good faith, but no warranty is given as to accuracy\nof information or results, or suitability for a particular use, nor is freedom from\npatent infringement to be inferred. Formulations are offered solely for consideration\nby the participating manufacturers. Continued use of this web site infers acceptance\nof this disclaimer.",
+        "present": true
+      },
+      "extraction_status": "success",
+      "quality": {
+        "warnings": [],
+        "errors": []
+      }
+    }
+  ],
+  "input_issues": [
+    {
+      "code": "TEST_PAGE_LIMIT_APPLIED",
+      "message": "اجرای آزمایشی محدود به 1 URL شد.",
+      "selected_pages": 1,
+      "available_unique_urls": 2110
+    }
+  ]
+}

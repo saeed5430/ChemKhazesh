@@ -1,0 +1,735 @@
+{
+  "source_url": "https://www.personalcaremagazine.com/formulations",
+  "source_title": "Formulations Search",
+  "depth": 0,
+  "total_links": 181,
+  "extracted_at": "2026-12-12T11:04:17+00:00",
+  "Formulations By Category": [
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/21/acne-blackhead-removal",
+      "link_text": "Acne/Blackhead Removal (7)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/29/anti-hair-loss",
+      "link_text": "Anti Hair Loss (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/30/anti-ageing",
+      "link_text": "Anti-Ageing (96)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/37/anti-pollution",
+      "link_text": "Anti-Pollution (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/13/baby-skin-care",
+      "link_text": "Baby Skin Care (24)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/14/body-care-cleansing",
+      "link_text": "Body Care/Cleansing (273)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/22/cleansing-moisturising",
+      "link_text": "Cleansing/Moisturising (356)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/10/cosmetic-powders-and-mousses",
+      "link_text": "Cosmetic Powders and Mousses (18)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/19/deodorants-anti-perspirants",
+      "link_text": "Deodorants/Anti-Perspirants (18)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/35/exfoliating",
+      "link_text": "Exfoliating (14)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/5/eye-cosmetics",
+      "link_text": "Eye Cosmetics (73)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/15/facial-care-cleansing",
+      "link_text": "Facial Care/Cleansing (194)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/6/foundation-and-bb-creams",
+      "link_text": "Foundation and BB Creams (88)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/7/fragrances",
+      "link_text": "Fragrances (7)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/1/hair-colour",
+      "link_text": "Hair Colour (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/2/hair-conditioning-treatment",
+      "link_text": "Hair Conditioning/Treatment (153)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/3/hair-styling",
+      "link_text": "Hair Styling (66)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/34/hand-sanitizer",
+      "link_text": "Hand Sanitizer (10)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/16/hand-foot-care",
+      "link_text": "Hand/Foot Care (31)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/8/lip-cosmetics",
+      "link_text": "Lip Cosmetics (109)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/20/male-grooming",
+      "link_text": "Male Grooming (27)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/9/nail-cosmetics",
+      "link_text": "Nail Cosmetics (6)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/12/oral-care",
+      "link_text": "Oral Care (6)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/32/self-tanning",
+      "link_text": "Self Tanning (12)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/4/shampoo",
+      "link_text": "Shampoo (123)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/31/skin-brightening",
+      "link_text": "Skin Brightening (21)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/33/skin-treatment",
+      "link_text": "Skin Treatment (180)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/26/soaps-cleansing-bars",
+      "link_text": "Soaps/Cleansing Bars (13)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/17/sun-care",
+      "link_text": "Sun Care (175)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-category/36/wet-wipes",
+      "link_text": "Wet wipes (2)"
+    }
+  ],
+  "Formulations By Supplier": [
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1899/aak-sweden-ab",
+      "link_text": "AAK Sweden AB (20)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2933/aako-bv",
+      "link_text": "Aako BV (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1265/ajinomoto-co-inc",
+      "link_text": "Ajinomoto Co Inc (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1780/akzo-nobel-surface-chemisty-pte-ltd",
+      "link_text": "Akzo Nobel Surface Chemisty Pte Ltd (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4760/alchemy-ingredients-ltd",
+      "link_text": "Alchemy Ingredients Ltd (15)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1795/aldivia-s-a-s",
+      "link_text": "Aldivia S.A.S (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2829/alfa-chemicals-ltd",
+      "link_text": "Alfa Chemicals Ltd (57)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3117/arxada",
+      "link_text": "Arxada (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1837/ascot-international",
+      "link_text": "Ascot International (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2831/ashland-inc",
+      "link_text": "Ashland Inc. (27)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3857/aurorium",
+      "link_text": "Aurorium (7)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5038/avant-zellulin",
+      "link_text": "Avant - Zellulin (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2930/barentz-international-b-v",
+      "link_text": "Barentz International B.V (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1785/basf-east-asia-regional-headquarters-ltd",
+      "link_text": "BASF East Asia Regional Headquarters Ltd (76)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2486/basildon-chemicals-kcc-beauty",
+      "link_text": "Basildon Chemicals (KCC Beauty) (16)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3612/berkem",
+      "link_text": "Berkem (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5312/bgg",
+      "link_text": "BGG (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3320/biesterfeld-spezialchemie-gmbh",
+      "link_text": "Biesterfeld Spezialchemie GmbH (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3412/bionap-s-r-l",
+      "link_text": "Bionap S.r.l (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3668/bitop-ag",
+      "link_text": "bitop AG (7)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2839/bk-giulini-gmbh",
+      "link_text": "BK Giulini GmbH (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2600/brb-international-bv",
+      "link_text": "BRB International BV (14)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5121/brenntag-holding-gmbh",
+      "link_text": "Brenntag Holding GmbH (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5279/brenntag-solutions-and-services-llc",
+      "link_text": "Brenntag Solutions and Services, LLC (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1259/cargill-beauty",
+      "link_text": "Cargill Beauty (26)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3913/cargill-beauty",
+      "link_text": "Cargill Beauty (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4706/caribbean-natural-products",
+      "link_text": "Caribbean Natural Products (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4960/caroiline-cosmetica",
+      "link_text": "Caroi'line Cosmetica (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2832/ceratec-sarl-natura-tec-division",
+      "link_text": "Ceratec Sarl (Natura-tec Division) (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5379/cff-gmbh-co",
+      "link_text": "CFF GmbH & Co (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3865/chemyunion-quimica-ltda",
+      "link_text": "Chemyunion Quimica LTDA (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5374/citroleo",
+      "link_text": "Citroleo (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5065/clariant",
+      "link_text": "Clariant (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1325/clariant-canada-inc",
+      "link_text": "Clariant (Canada) Inc, (100)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1257/clariant-international-ltd",
+      "link_text": "Clariant International Ltd (35)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1787/clr-chemisches-laboratorium-dr-kurt-richter-gmbh",
+      "link_text": "CLR Chemisches Laboratorium/DR Kurt Richter GmbH (35)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1339/codif-technologie-naturelle",
+      "link_text": "Codif Technologie Naturelle (6)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5252/core-biogenesis",
+      "link_text": "Core Biogenesis (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1850/cornelius-group",
+      "link_text": "Cornelius Group (38)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1347/corum-incorporation",
+      "link_text": "Corum Incorporation (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2529/covation-bio-pdo",
+      "link_text": "Covation Bio PDO (14)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2665/croda-beauty",
+      "link_text": "Croda Beauty (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1270/croda-beauty-actives-formerly-sederma",
+      "link_text": "Croda Beauty Actives (formerly Sederma) (63)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1287/croda-europe-ltd",
+      "link_text": "Croda Europe Ltd (30)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1285/croda-inc",
+      "link_text": "Croda Inc (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5119/de-monchy-international-b-v",
+      "link_text": "De Monchy International B.V. (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2834/desert-king-international",
+      "link_text": "Desert King International (18)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1286/dsm-nutritional-products-asia-pacific",
+      "link_text": "DSM Nutritional Products Asia Pacific (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3289/dsm-firmenich",
+      "link_text": "dsm-firmenich (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1318/eckart-gmbh",
+      "link_text": "Eckart GmbH (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1808/elementis-specialties-inc",
+      "link_text": "Elementis Specialties Inc (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2020/emd-millipore",
+      "link_text": "EMD Millipore (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2207/evonik-dr-straetmans-gmbh",
+      "link_text": "Evonik Dr. Straetmans GmbH (11)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2224/evonik-nutrition-care-gmbh",
+      "link_text": "Evonik Nutrition & Care GmbH (80)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2061/fmc-biopolymer",
+      "link_text": "FMC Biopolymer (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1341/galaxy-surfactants-ltd",
+      "link_text": "Galaxy Surfactants Ltd (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1336/gattefosse-sas",
+      "link_text": "Gattefossé SAS (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4617/gelest-inc",
+      "link_text": "Gelest, Inc. (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3324/givaudan",
+      "link_text": "Givaudan (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2305/grant-industries-inc",
+      "link_text": "Grant Industries Inc (29)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1790/greentech-sa",
+      "link_text": "Greentech SA (11)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2493/hallstar",
+      "link_text": "Hallstar (113)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1319/hallstar-italia-bt-company",
+      "link_text": "HallStar Italia - B&T Company (59)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1918/harke-uk-ireland",
+      "link_text": "Harke UK & Ireland (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1871/hercules-chemical-solutions-pte-ltd",
+      "link_text": "Hercules Chemical Solutions Pte Ltd (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4982/holiferm",
+      "link_text": "Holiferm (12)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2483/hydrior-ag",
+      "link_text": "Hydrior AG (85)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1309/ichimaru-pharcos-co-ltd",
+      "link_text": "Ichimaru Pharcos Co Ltd (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5233/inabata-france-sas",
+      "link_text": "Inabata France SAS (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3119/indena-s-p-a",
+      "link_text": "Indena S.p.A (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1801/innospec-ltd",
+      "link_text": "Innospec Ltd (20)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5316/innosya-lesaffre-international",
+      "link_text": "Innosya (Lesaffre International) (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3650/innovacos",
+      "link_text": "Innovacos (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1792/inolex",
+      "link_text": "Inolex (17)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5263/jover-scientech-s-l",
+      "link_text": "Jover Scientech S.L. (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2672/jungbunzlauer",
+      "link_text": "Jungbunzlauer (10)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5054/kaffe-bueno",
+      "link_text": "Kaffe Bueno (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1283/kahl-co-gmbh",
+      "link_text": "Kahl & Co GmbH (10)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1323/kalitrofi-ltd",
+      "link_text": "Kalitrofi Ltd (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3861/klk-oleo",
+      "link_text": "KLK OLEO (12)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1332/kobo-products",
+      "link_text": "Kobo Products (36)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1269/koei-kogyo-co-ltd",
+      "link_text": "Koei Kogyo Co Ltd (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3140/koster-keunen-llc",
+      "link_text": "Koster Keunen, LLC. (35)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4390/laboratoires-expanscience",
+      "link_text": "Laboratoires Expanscience (6)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1260/laboratoires-prodhyg",
+      "link_text": "Laboratoires Prod'Hyg (6)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3423/lamberti-spa",
+      "link_text": "Lamberti SpA (32)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2827/lessonia",
+      "link_text": "Lessonia (24)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1350/lipoid-kosmetik-ag",
+      "link_text": "Lipoid Kosmetik AG (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1289/lipotec-sa",
+      "link_text": "Lipotec SA (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3670/lipotrue",
+      "link_text": "Lipotrue (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1296/lonza-personal-care",
+      "link_text": "Lonza Personal Care (20)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4957/lubrizol-beauty",
+      "link_text": "Lubrizol Beauty (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1308/lubrizol-southeast-asia-pte-ltd",
+      "link_text": "Lubrizol Southeast Asia (Pte) Ltd (13)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5281/maycos",
+      "link_text": "Maycos (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1245/mibelle-biochemistry-solabia-biochemistry-ag",
+      "link_text": "Mibelle Biochemistry | Solabia Biochemistry AG (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3671/mitsubishi-corporation-life-sciences",
+      "link_text": "Mitsubishi Corporation Life Sciences (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3203/mmp-inc",
+      "link_text": "MMP Inc (13)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5013/momentive-performance-products",
+      "link_text": "Momentive Performance Products (10)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5383/mp-gokyo-food-chemical",
+      "link_text": "MP GOKYO FOOD & CHEMICAL (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3946/nagase-co-ltd",
+      "link_text": "Nagase & Co.,Ltd (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4953/nagase-viita-co-ltd",
+      "link_text": "Nagase Viita Co., Ltd. (11)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1310/nalco-japan-co-ltd",
+      "link_text": "Nalco Japan Co., Ltd. (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3226/naturochim-sarl",
+      "link_text": "NATUROCHIM SARL (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1284/nucrea",
+      "link_text": "Nucrea (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2571/oat-cosmetics",
+      "link_text": "Oat Cosmetics (10)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4547/oleon",
+      "link_text": "Oleon (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4899/paradigm",
+      "link_text": "Paradigm (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5037/pilot-chemical-company",
+      "link_text": "Pilot Chemical Company (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1793/presperse-inc",
+      "link_text": "Presperse Inc. (53)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1292/provital-sa",
+      "link_text": "Provital SA (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1291/purac-asia-pacific-pte-ltd",
+      "link_text": "Purac Asia Pacific Pte Ltd (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1867/rhodia-asia-pacific-pte-ltd",
+      "link_text": "Rhodia Asia Pacific Pte Ltd (5)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1798/rita-corporation",
+      "link_text": "RITA Corporation (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4023/roelmi-hpc",
+      "link_text": "ROELMI HPC (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1807/sabinsa-corporation",
+      "link_text": "Sabinsa Corporation (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4978/salicylates-and-chemicals-pvt-ltd",
+      "link_text": "Salicylates and Chemicals Pvt Ltd (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4323/schill-seilacher-gmbh",
+      "link_text": "Schill & Seilacher GmbH (1)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2206/schulke-mayr-gmbh",
+      "link_text": "Schulke & Mayr GmbH (6)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1919/sensient-cosmetic-technologies",
+      "link_text": "Sensient Cosmetic Technologies (10)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1261/seppic",
+      "link_text": "Seppic (18)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1282/silab",
+      "link_text": "Silab (12)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1794/sinerga-s-p-a",
+      "link_text": "Sinerga S.p.A. (27)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2828/sino-lion",
+      "link_text": "Sino Lion (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2290/solabia-group",
+      "link_text": "Solabia Group (7)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3829/spec-chem-industry-inc",
+      "link_text": "Spec-Chem Industry Inc (11)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1806/stepan-company",
+      "link_text": "Stepan Company (7)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1841/stephenson-group-limited",
+      "link_text": "Stephenson Group Limited (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1804/strahl-pitsch-inc",
+      "link_text": "Strahl & Pitsch Inc (13)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5155/summit-cosmetics-europe",
+      "link_text": "Summit Cosmetics Europe (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1290/susonity",
+      "link_text": "Susonity (15)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5309/swedish-algae-factory",
+      "link_text": "Swedish Algae Factory (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4964/syensqo",
+      "link_text": "Syensqo (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/4699/syensqo",
+      "link_text": "Syensqo (9)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3228/symrise-ag",
+      "link_text": "Symrise AG (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1311/symrise-asia-pacific-pte-ltd",
+      "link_text": "Symrise Asia Pacific Pte Ltd (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2830/sytheon-ltd",
+      "link_text": "Sytheon Ltd (8)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1838/tagra-biotechnologies-ltd",
+      "link_text": "Tagra Biotechnologies Ltd. (2)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5289/the-green-cell",
+      "link_text": "The Green Cell (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1811/tri-k-industries",
+      "link_text": "TRI-K Industries (66)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1240/vanderbilt-minerals-llc",
+      "link_text": "Vanderbilt Minerals LLC (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1809/vantage-jeen-int",
+      "link_text": "Vantage (JEEN Int.) (121)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1275/vantage-specialty-ingredients",
+      "link_text": "Vantage Specialty Ingredients (33)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2783/variati-spa",
+      "link_text": "Variati SPA (13)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/2060/vivimed-labs",
+      "link_text": "Vivimed Labs (14)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3870/volpker-spezialprodukte-gmbh",
+      "link_text": "Völpker Spezialprodukte GmbH (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1306/wacker-chemie-ag",
+      "link_text": "Wacker Chemie AG (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5254/weidmann-fiber-technology-by-weidmann-electrical-technology-ag",
+      "link_text": "Weidmann Fiber Technology by Weidmann Electrical Technology AG (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5364/wilmar-trading-pte-ltd",
+      "link_text": "Wilmar Trading Pte Ltd (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/5393/woresan-gmbh",
+      "link_text": "WORESAN GmbH (4)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/3413/worlee-chemie-gmbh",
+      "link_text": "Worlee-Chemie GmbH (3)"
+    },
+    {
+      "url": "https://www.personalcaremagazine.com/formulations-by-company/1346/zschimmer-schwarz-gmbh-co-kg",
+      "link_text": "Zschimmer & Schwarz GmbH & Co. KG (29)"
+    }
+  ]
+}

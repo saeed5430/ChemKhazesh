@@ -24,12 +24,19 @@ class FormulationSpider(scrapy.Spider):
 
     name = "formulation_spider"
 
+    # This profile applies only to formulation_spider. The category spider
+    # keeps the project's original conservative settings.
+    # Four tabs share one Chrome process/context to keep memory bounded.
     custom_settings = {
-        "CONCURRENT_REQUESTS": 1,
-        "DOWNLOAD_DELAY": 2,
+        "CONCURRENT_REQUESTS": 4,
+        "CONCURRENT_REQUESTS_PER_DOMAIN": 4,
+        "DOWNLOAD_DELAY": 1.0,
         "DOWNLOAD_TIMEOUT": 90,
         "PLAYWRIGHT_MAX_CONTEXTS": 1,
-        "PLAYWRIGHT_MAX_PAGES_PER_CONTEXT": 1,
+        "PLAYWRIGHT_MAX_PAGES_PER_CONTEXT": 4,
+        "PLAYWRIGHT_ABORT_REQUEST": (
+            "khazesh_chem.playwright_policy.should_abort_request"
+        ),
     }
 
     def __init__(
@@ -183,6 +190,31 @@ class FormulationSpider(scrapy.Spider):
                 "این پروژه به‌صورت خودکار از Playwright Chromium استفاده نمی‌کند."
             )
         self.logger.info("Using system Google Chrome: %s", chrome_path)
+
+        concurrency = self.settings.getint("CONCURRENT_REQUESTS")
+        per_domain = self.settings.getint("CONCURRENT_REQUESTS_PER_DOMAIN")
+        playwright_pages = self.settings.getint(
+            "PLAYWRIGHT_MAX_PAGES_PER_CONTEXT"
+        )
+        download_delay = self.settings.getfloat("DOWNLOAD_DELAY")
+
+        self.logger.info(
+            "Parallel profile | concurrency=%d | per_domain=%d | "
+            "playwright_pages_per_context=%d | contexts=%d | "
+            "download_delay=%.2fs | blocked_resources=image,font,media",
+            concurrency,
+            per_domain,
+            playwright_pages,
+            self.settings.getint("PLAYWRIGHT_MAX_CONTEXTS"),
+            download_delay,
+        )
+        if playwright_pages < concurrency:
+            self.logger.warning(
+                "PLAYWRIGHT_MAX_PAGES_PER_CONTEXT (%d) is lower than "
+                "CONCURRENT_REQUESTS (%d); Playwright page capacity may throttle the crawl.",
+                playwright_pages,
+                concurrency,
+            )
 
         if self.output_dir is None:
             raise RuntimeError("OUTPUT_DIR در تنظیمات Scrapy پیکربندی نشده است.")
@@ -536,6 +568,33 @@ class FormulationSpider(scrapy.Spider):
         if len(self.completed_urls) >= self.expected_pages and not self.summary_emitted:
             yield self._build_summary_item()
 
+    def _build_performance_metadata(self) -> dict:
+        """Record effective concurrency and Playwright resource statistics."""
+        stats = self.crawler.stats.get_stats()
+        return {
+            "scrapy_concurrency": self.settings.getint("CONCURRENT_REQUESTS"),
+            "scrapy_concurrency_per_domain": self.settings.getint(
+                "CONCURRENT_REQUESTS_PER_DOMAIN"
+            ),
+            "download_delay_seconds": self.settings.getfloat("DOWNLOAD_DELAY"),
+            "playwright_max_contexts": self.settings.getint(
+                "PLAYWRIGHT_MAX_CONTEXTS"
+            ),
+            "playwright_max_pages_per_context": self.settings.getint(
+                "PLAYWRIGHT_MAX_PAGES_PER_CONTEXT"
+            ),
+            "blocked_resource_types": ["image", "font", "media"],
+            "max_observed_playwright_pages": int(
+                stats.get("playwright/page_count/max_concurrent", 0)
+            ),
+            "aborted_asset_requests": int(
+                stats.get("playwright/request_count/aborted", 0)
+            ),
+            "playwright_browser_requests": int(
+                stats.get("playwright/request_count", 0)
+            ),
+        }
+
     def _build_summary_item(self) -> DepthTwoSummaryItem:
         if self.summary_emitted:
             raise RuntimeError("Depth-two summary has already been emitted.")
@@ -639,15 +698,21 @@ class FormulationSpider(scrapy.Spider):
             "http_success_rate_percent": round((http_success / total) * 100, 2) if total else 0.0,
             "test_limit_applied": self.run_limited,
             "parser_version": PARSER_VERSION,
+            "performance": self._build_performance_metadata(),
         }
 
+        performance = metadata["performance"]
         self.logger.info(
-            "Depth-two crawl finished | total=%d | success=%d | partial=%d | failed=%d | duration=%.2fs",
+            "Depth-two crawl finished | total=%d | success=%d | partial=%d | "
+            "failed=%d | duration=%.2fs | max_parallel_pages=%d | "
+            "aborted_asset_requests=%d",
             total,
             successful,
             partial,
             failed,
             duration,
+            performance["max_observed_playwright_pages"],
+            performance["aborted_asset_requests"],
         )
 
         return DepthTwoSummaryItem(

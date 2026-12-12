@@ -2,6 +2,6 @@
 __pycache__/
 *.py[cod]
 .scrapy/
-output/*.json
-output/*.jl
-output/*.csv
+# output/*.json
+# output/*.jl
+# output/*.csv
